@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Workshop 01 - Addition</string>
+    <string name="title_addition">Addition of Two Numbers</string>
+    <string name="hint_num1">Enter First Number</string>
+    <string name="hint_num2">Enter Second Number</string>
+    <string name="btn_add">Add</string>
+    <string name="result_default">Result: </string>
+</resources>
